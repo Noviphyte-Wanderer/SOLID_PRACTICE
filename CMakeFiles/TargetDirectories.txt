@@ -1,0 +1,3 @@
+/mnt/c/Users/Anima/OneDrive/Documents/TestingWebpages/Projects/C++_Projects/CS100 Stuff/SOLID_PRACTICE/CMakeFiles/SOLID_PRACTICE.dir
+/mnt/c/Users/Anima/OneDrive/Documents/TestingWebpages/Projects/C++_Projects/CS100 Stuff/SOLID_PRACTICE/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Anima/OneDrive/Documents/TestingWebpages/Projects/C++_Projects/CS100 Stuff/SOLID_PRACTICE/CMakeFiles/rebuild_cache.dir
